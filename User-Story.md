@@ -52,3 +52,20 @@
 - **PUT/PATCH '/products/:productId/:reviewId' - Update a review for a product:**
   - As an authorized user, I want to be able to update my own review for a product.
   - When I submit a form with updated content for my review on the '/products/:productId/:reviewId' page, my review should be updated in the database.
+**Order Routes:**
+
+- **Retrieve All Orders:**
+   - **Route:** GET /orders
+   - As a buyer, I can view all my orders.
+
+- **Place a New Order:**
+   - **Route:** POST /orders/new
+   - As a buyer, I can place a new order by submitting a form with the required order details on the '/orders/new' page.
+
+- **Cancel an Order:**
+   - **Route:** DELETE /orders/:orderId
+   - As a buyer, I can cancel an existing order by clicking on a cancel button associated with a specific order on the '/orders' page.
+
+- **Update Order Details:**
+   - **Route:** PUT/PATCH /orders/:orderId
+   - As a buyer, I can update the details of an existing order by submitting a form with updated details for a specific order on the '/orders/:orderId' page.
