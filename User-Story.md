@@ -76,21 +76,15 @@
 **Acceptance Criteria:**
 - **Access Wishlist:**
    - GET '/wish-list' There should be a dedicated section or page on the website where I can access my wishlist.
-
 - **Add Products to Wishlist:**
    - On product pages, there should be an option to add the product to my wishlist.
    - When I click on the "Add to Wishlist" button or icon, the product should be added to my wishlist.
-
 - **View Wishlist:**
    - When I access my wishlist, I should see a list of all the products I've added, along with their details such as name, description, price, and preview image.
    - Each product in the wishlist should have options to view the product details, move it to the shopping cart, or remove it from the wishlist.
-
 - **Manage Wishlist:**
    - I should be able to easily manage my wishlist by adding, removing, or updating products as needed.
    - There should be options to remove individual products from the wishlist or clear the entire wishlist at once.
-
-## Checkout
-- **POST '/orders/checkout'**: Initiates the checkout process, creating an order based on the contents of the user's shopping cart. Upon successful completion, it creates a new order and clears the user's shopping cart.
 
 ## Search Feature
 **As a** user
@@ -110,5 +104,7 @@
 - **Clear Search Option:**
    - There should be a clear option to reset the search and return to the default homepage.
 
+## Checkout
+- **POST '/orders/checkout'**: Initiates the checkout process, creating an order based on the contents of the user's shopping cart. Upon successful completion, it creates a new order and clears the user's shopping cart.
 
 
