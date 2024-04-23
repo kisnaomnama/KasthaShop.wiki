@@ -77,16 +77,16 @@
 **I want to** be able to search for products using a search bar,
 **So that I can** easily find items I'm interested in.
 **Acceptance Criteria:**
-1. **Search Input Field:**
+- **Search Input Field:**
    - On the homepage navigation bar, there is a displayed search input field.
-2. **Search Functionality:**
+- **Search Functionality:**
    - When I enter a keyword or phrase into the search input field and press Enter or click on the search icon, the website should display product details matching my search query.
    - **Route:** GET /search?query={search_query}
-3. **Search Results Page:**
+- **Search Results Page:**
    - GET /product/:productId- Upon performing a search, I should be redirected to a search results page displaying products matching my query.
    - Each search result should include the product name, description, price, and preview image.
-4. **Search Suggestions/Autocomplete:**
+- **Search Suggestions/Autocomplete:**
    - As I type my search query, the website should provide suggestions or autocomplete options based  matching product names.
-5. **Clear Search Option:**
+- **Clear Search Option:**
    - There should be a clear option to reset the search and return to the default homepage.
 
