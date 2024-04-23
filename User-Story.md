@@ -62,3 +62,17 @@
    - As a buyer, I can cancel an existing order by clicking on a cancel button associated with a specific order on the '/orders' page.
 - **PUT/PATCH '/orders/:orderId'**
    - As a buyer, I can update the details of an existing order by submitting a form with updated details for a specific order on the '/orders/:orderId' page.
+
+## Shopping Cart
+## View Cart
+- **GET '/cart'**: Retrieves the contents of the user's shopping cart.
+## Add to Cart
+- **POST '/cart/add'**: Adds a product to the user's shopping cart. Requires parameters such as productId and quantity.
+## Remove from Cart
+- **DELETE '/cart/remove/:productId'**: Removes a specific product from the user's shopping cart. Requires the productId as a parameter.
+## Update Quantity
+- **PUT/PATCH '/cart/update/:productId'**: Updates the quantity of a product in the user's shopping cart. Requires the productId and new quantity as parameters.
+
+## Checkout
+- **POST '/orders/checkout'**: Initiates the checkout process, creating an order based on the contents of the user's shopping cart. Upon successful completion, it creates a new order and clears the user's shopping cart.
+
