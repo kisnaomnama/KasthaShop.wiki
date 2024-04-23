@@ -1,1 +1,2 @@
-Welcome to the KasthaShop wiki!
+
+Welcome to KasthaShop!!!
