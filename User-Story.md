@@ -52,7 +52,8 @@
 - **PUT/PATCH '/products/:productId/:reviewId' - Update a review for a product:**
   - As an authorized user, I want to be able to update my own review for a product.
   - When I submit a form with updated content for my review on the '/products/:productId/:reviewId' page, my review should be updated in the database.
-**Order Routes:**
+
+## Orders
 
 - **Retrieve All Orders:**
    - **Route:** GET /orders
