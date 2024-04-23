@@ -1,0 +1,54 @@
+# User Stories
+
+## Sign Up
+- As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+- **When I'm on the /signup page:**
+  - I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+  - I would like the website to log me in upon successful completion of the sign-up form, so that I can seamlessly access the site's functionality.
+- **When I enter invalid data on the sign-up form:**
+  - I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password), so that I can try again without needing to refill forms I entered valid data into.
+
+## Log In
+- As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+- **When I'm on the /login page:**
+  - I would like to be able to enter my email and password on a clearly laid out form.
+  - I would like the website to log me in upon successful completion of the log-in form, so that I can seamlessly access the site's functionality.
+- **When I enter invalid data on the log-in form:**
+  - I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password), so that I can try again without needing to refill forms I entered valid data into.
+
+## Demo User
+- As an unregistered and unauthorized user, I would like an easy-to-find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+- **When I'm on either the /signup or /login pages:**
+  - I can click on a Demo User button to log me in and allow me access as a normal user, so that I can test the site's features and functionality without needing to stop and enter credentials.
+
+## Log Out
+- As a logged-in user, I want to log out via an easy-to-find log out button on the navigation bar.
+- **While on any page of the site:**
+  - I can log out of my account and be redirected to a page displaying the landing page.
+
+## Products
+- **GET '/products' - Retrieve all the products:**
+  - I can view the list of products and their details, including name, description, price, and preview image.
+- **POST '/products/new' - Add new product:**
+  - As an authorized user, I want to be able to add a new product to the website.
+  - When I submit a form with the required product details on the '/products/new' page, the product should be added to the database.
+- **DELETE '/products/:productId' - Delete a product:**
+  - As an authorized user, I want to be able to delete a product from the website.
+  - When I click on a delete button associated with a specific product on the '/products' page, that product should be removed from the database.
+- **PUT/PATCH '/products/product/:productId' - Update a product:**
+  - As an authorized user, I want to be able to update the details of a product.
+  - When I submit a form with updated details for a specific product on the '/products/:productId' page, those details should be updated in the database.
+
+## Reviews
+- **GET '/products/:productId/reviews' - Retrieve all the reviews of a product:**
+  - As a user, I want to be able to view all the reviews for a specific product.
+  - When I visit the '/products/:productId/reviews' page, I should see a list of all reviews for that product.
+- **POST '/products/:productId/reviews/new' - Add a new review to a product:**
+  - As an authorized user, I want to be able to add a new review to a product.
+  - When I submit a form with my review on the '/products/:productId/reviews/new' page, my review should be added to the reviews section of that product.
+- **DELETE '/products/:productId/:reviewid' - Delete a review from a product:**
+  - As an authorized user, I want to be able to delete my own review from a product.
+  - When I click on a delete button associated with my review on the '/products/:productId/reviews' page, my review should be removed from the database.
+- **PUT/PATCH '/products/:productId/:reviewId' - Update a review for a product:**
+  - As an authorized user, I want to be able to update my own review for a product.
+  - When I submit a form with updated content for my review on the '/products/:productId/:reviewId' page, my review should be updated in the database.
