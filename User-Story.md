@@ -72,7 +72,7 @@
 ## Checkout
 - **POST '/orders/checkout'**: Initiates the checkout process, creating an order based on the contents of the user's shopping cart. Upon successful completion, it creates a new order and clears the user's shopping cart.
 
-##Search Feature
+## Search Feature
 **As a** user
 **I want to** be able to search for products using a search bar,
 **So that I can** easily find items I'm interested in.
