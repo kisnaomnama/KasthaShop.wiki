@@ -1,0 +1,1 @@
+[KasthaShopDB-Diagram](https://dbdiagram.io/d/65c547abac844320aec4af75)
